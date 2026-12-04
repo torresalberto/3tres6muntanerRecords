@@ -49,7 +49,7 @@
 
     <link rel="stylesheet" href="/styles.css?v=1" />
     <link rel="stylesheet" href="/css/nav.css" />
-    <link rel="stylesheet" href="/css/alberto.css?v=4" />
+    <link rel="stylesheet" href="/css/alberto.css?v=5" />
 
     <script type="application/ld+json">
       {
@@ -150,6 +150,9 @@
           <p class="cn-hero-kicker">MIEMBRO Nº 002 DEL CREW</p>
           <h1 class="cn-name" id="cnName">ALB</h1>
           <p class="cn-hero-sub">PROGRESSIVE HOUSE · DOWNTEMPO · DETROIT HOUSE</p>
+          <p class="cn-hero-cta">
+            <a href="#contrataciones" data-book="hero">SET GRATIS DE 1 HORA → CONTRATACIONES</a>
+          </p>
 
           <div class="cn-stage" data-cine>
             <p class="cn-stage-label">
@@ -363,6 +366,62 @@
         </ul>
       </section>
 
+      <!-- ================================================ 03 contrataciones -->
+      <section class="cn-sec" id="contrataciones" aria-labelledby="cnBookH">
+        <header class="cn-sec-head" data-cine>
+          <span class="cn-idx">03 — CONTRATACIONES</span>
+          <h2 class="cn-sec-h" id="cnBookH">Set gratis de 1 hora</h2>
+        </header>
+
+        <div class="cn-book" data-cine>
+          <p class="cn-book-lead">
+            Para foros, bares y colectivos de Pachuca, Ciudad de México y alrededores: una hora de
+            set sin costo, como prueba para una fecha suya. Progressive house, downtempo y Detroit
+            house. Dime qué hay en cabina y me adapto.
+          </p>
+
+          <dl class="cn-credits">
+            <div>
+              <dt>SET</dt>
+              <dd>1 hora, gratis</dd>
+            </div>
+            <div>
+              <dt>GÉNEROS</dt>
+              <dd>Progressive · Downtempo · Detroit</dd>
+            </div>
+            <div>
+              <dt>ZONA</dt>
+              <dd>Pachuca · CDMX</dd>
+            </div>
+            <div>
+              <dt>FECHAS</dt>
+              <dd>Dic 2026 · Ene 2027</dd>
+            </div>
+          </dl>
+
+          <div class="cn-book-cta">
+            <a
+              class="cn-stage-open"
+              href="https://ig.me/m/bet.up_"
+              target="_blank"
+              rel="noopener"
+              data-book="ig-dm"
+              >Escríbeme por Instagram ↗</a
+            >
+            <a
+              class="cn-stage-open cn-stage-open--mail"
+              href="mailto:torresalberto.r9@gmail.com?subject=Set%20de%201%20hora%20%E2%80%94%203TRES6&body=Hola%20ALB%2C%20tenemos%20fecha%20el%20___%20en%20___."
+              data-book="mail"
+              >o por correo ↗</a
+            >
+          </div>
+
+          <p class="cn-book-note">
+            Ya suena arriba el minimix de 1 hora. Si la fecha les sirve, con decir el día basta.
+          </p>
+        </div>
+      </section>
+
       <footer class="footer">
         <div class="footer-container">
           <div class="footer-brand">
@@ -411,5 +470,16 @@
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js" defer></script>
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js" defer></script>
     <script src="/js/alberto.js" defer></script>
+    <script>
+      // Booking CTA tracking: counts real booking taps separately from pageviews.
+      document.addEventListener('click', function (e) {
+        var a = e.target.closest('[data-book]');
+        if (!a || typeof gtag !== 'function') return;
+        gtag('event', 'booking_click', {
+          channel: a.getAttribute('data-book'),
+          link_url: a.getAttribute('href'),
+        });
+      });
+    </script>
   </body>
 </html>

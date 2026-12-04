@@ -614,6 +614,63 @@ body.cn-view-locked {
   }
 }
 
+/* --------------------------------------------------- 03 contrataciones */
+.cn-book {
+  border: 1px solid var(--cn-line);
+  background: var(--cn-panel);
+  padding: clamp(1.3rem, 3.5vw, 2.4rem);
+}
+.cn-book-lead {
+  margin: 0 0 1.5rem;
+  max-width: 60ch;
+  font: 400 clamp(0.98rem, 2.1vw, 1.12rem) / 1.65 var(--cn-sans);
+  color: var(--cn-ink);
+}
+.cn-book .cn-credits {
+  margin: 0 0 1.6rem;
+}
+.cn-book-cta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1.4rem;
+}
+.cn-book-cta .cn-stage-open {
+  margin-top: 0;
+}
+.cn-book-cta .cn-stage-open:not(.cn-stage-open--mail) {
+  padding: 0.85rem 1.15rem;
+  border-bottom: 0;
+  background: var(--cn-amber);
+  color: #060606;
+  letter-spacing: 0.12em;
+}
+.cn-book-cta .cn-stage-open:not(.cn-stage-open--mail):hover {
+  background: #ffc43d;
+  color: #060606;
+}
+.cn-book-note {
+  margin: 1.2rem 0 0;
+  font: 400 0.76rem/1.55 var(--cn-mono);
+  color: var(--cn-mute);
+}
+.cn-hero-cta {
+  margin: 1.15rem 0 0;
+}
+.cn-hero-cta a {
+  display: inline-block;
+  font: 700 0.7rem/1 var(--cn-mono);
+  letter-spacing: 0.16em;
+  color: var(--cn-amber);
+  text-decoration: none;
+  border-bottom: 1px solid var(--cn-amber);
+  padding-bottom: 0.28rem;
+}
+.cn-hero-cta a:hover {
+  color: var(--cn-ink);
+  border-color: var(--cn-ink);
+}
+
 @media (prefers-reduced-motion: reduce) {
   .cn-page .header[data-smart-header] {
     transition: none;
